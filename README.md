@@ -2,6 +2,10 @@
 
 Zoet+ is now a deployable Streamlit web app for secure meeting rooms with login, PostgreSQL persistence, webcam access, focus metadata, chat, and optional OpenAI moderation.
 
+![Zoet+ Live Video & Focus Room](assets/zoet-room.webp)
+
+![Zoet+ Sign-in Screen](assets/zoet-landing.webp)
+
 The public deployment entrypoint is:
 
 ```bash
